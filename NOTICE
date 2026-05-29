@@ -1,0 +1,30 @@
+selfreflect — agent-trace friction analyzer
+Copyright (c) 2026 Tasos Yalanopoulos
+
+This project incorporates ideas and code patterns from the following MIT-licensed projects:
+
+----------------------------------------------------------------------
+lucemia/claude-session-analyzer
+https://github.com/lucemia/claude-session-analyzer
+MIT License
+
+Phrase lists for hedge / reasoning-loop / premature-stop / self-error detection,
+sentiment word lists, frustration markers, the "edit without prior Read" 10-call
+lookback heuristic, and empirical Read:Edit threshold benchmarks (originally from
+anthropics/claude-code#42796 by Stella Laurenzo) are adapted from this project.
+----------------------------------------------------------------------
+accidentalrebel/claude-skill-session-retrospective
+https://github.com/accidentalrebel/claude-skill-session-retrospective
+MIT License
+
+Per-session retrospective report template structure (TL;DR / Journey / Mistakes /
+Techniques / Takeaways) is adapted from this project's SKILL.md.
+----------------------------------------------------------------------
+Tomatio13/session-analyzer
+https://github.com/Tomatio13/session-analyzer
+MIT License
+
+Multi-source adapter pattern (separate adapters per agent platform feeding into a
+common normalizer) and the turn-based event aggregation approach are adapted from
+this project.
+----------------------------------------------------------------------

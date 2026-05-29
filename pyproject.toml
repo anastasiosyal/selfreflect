@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "selfreflect"
+version = "0.1.0"
+description = "Agent-trace friction analyzer for Claude Code and Cursor sessions"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Tasos Yalanopoulos", email = "anastasiosyal@users.noreply.github.com" }]
+license = { text = "MIT" }
+keywords = ["claude-code", "cursor", "agent", "trace", "friction", "observability"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-cov>=4"]
+
+[project.scripts]
+selfreflect = "selfreflect.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
